@@ -4,17 +4,17 @@
   "go": {
     "image": "golang",
     "tag": "1.27.4-trixie",
-    "digest": "sha256:f18c3d73a184fb0582828510722e723b63a93f7188d11dd223d9be6f6880e65d"
+    "digest": "sha256:430985542100b871e108ccc00e8dcc5eef08ca14ee5825e98ebf563d8ffec4ee"
   },
   "images": {
     "redis-8": {
       "engine": "redis",
       "line": "8",
-      "release": "8.10.3",
+      "release": "8.12.0",
       "base": {
         "image": "redis",
-        "tag": "8.10.3",
-        "digest": "sha256:1f88291b4c57bdf249f02eb085a8669889b2d2954e91d4de5118a5da6b78dd53"
+        "tag": "8.12.0",
+        "digest": "sha256:56a1737794e36c3ebe8a4544a8ab421af3ab1a6488fb2238aec228c404933fed"
       },
       "packages": {
         "procps": "2:4.0.4-9",
@@ -38,7 +38,7 @@
       "base": {
         "image": "redis",
         "tag": "7.2.17",
-        "digest": "sha256:5b816bb37d9707a70f10ef5002ecf8ee431750d397010fc4314c93dca887962f"
+        "digest": "sha256:8ee762cfc4d740ebe5f1371b108487a129cf5fd68b40156d183fc17f0ae512dc"
       },
       "packages": {
         "procps": "2:4.0.2-3",
