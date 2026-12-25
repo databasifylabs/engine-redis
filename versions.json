@@ -3,25 +3,25 @@
   "sdk": "1.0.0",
   "go": {
     "image": "golang",
-    "tag": "1.27.4-trixie",
-    "digest": "sha256:f18c3d73a184fb0582828510722e723b63a93f7188d11dd223d9be6f6880e65d"
+    "tag": "1.27.5-trixie",
+    "digest": "sha256:9e90ede802d84ae4c908cea5ebd9751386bd5c925d94e51c45b38844341e4e50"
   },
   "images": {
     "redis-8": {
       "engine": "redis",
       "line": "8",
-      "release": "8.10.3",
+      "release": "8.12.2",
       "base": {
         "image": "redis",
-        "tag": "8.10.3",
-        "digest": "sha256:1f88291b4c57bdf249f02eb085a8669889b2d2954e91d4de5118a5da6b78dd53"
+        "tag": "8.12.2",
+        "digest": "sha256:f0f308ce3b9a22a57e11df9e8d7fdfc48daf4351c3ca3d2c017a2fb0e9df071a"
       },
       "packages": {
         "procps": "2:4.0.4-9",
         "iproute2": "6.15.0-1",
         "jq": "1.7.1-6+deb13u4",
         "curl": "8.14.1-2+deb13u7",
-        "openssl": "3.5.9-1~deb13u1",
+        "openssl": "3.5.10-1~deb13u1",
         "ca-certificates": "20250419+deb13u1"
       },
       "sources": {
@@ -38,7 +38,7 @@
       "base": {
         "image": "redis",
         "tag": "7.2.17",
-        "digest": "sha256:5b816bb37d9707a70f10ef5002ecf8ee431750d397010fc4314c93dca887962f"
+        "digest": "sha256:6a8e28edea75d4d5e9c98447447cc6c69f5ddb451f79177b10d76e877a6bdee5"
       },
       "packages": {
         "procps": "2:4.0.2-3",
